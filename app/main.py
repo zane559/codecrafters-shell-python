@@ -2,6 +2,7 @@ import sys
 
 
 def main():
+    #this will make the program run indefinitely until the user exits it after the user inputs data and if the command is invalid and print the error prompt it will loop to the step 1 $
     while True:
 
         sys.stdout.write("$ ")
